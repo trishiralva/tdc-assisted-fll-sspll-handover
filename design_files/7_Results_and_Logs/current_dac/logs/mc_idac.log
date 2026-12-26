@@ -1,0 +1,3954 @@
+
+Cadence (R) Virtuoso (R) Spectre (R) Circuit Simulator
+Version 12.1.0.347.isr3 32bit -- 10 Jan 2013
+Copyright (C) 1989-2012 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence, Virtuoso and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Protected by U.S. Patents: 
+        5,610,847; 5,790,436; 5,812,431; 5,859,785; 5,949,992; 5,987,238; 
+        6,088,523; 6,101,323; 6,151,698; 6,181,754; 6,260,176; 6,278,964; 
+        6,349,272; 6,374,390; 6,493,849; 6,504,885; 6,618,837; 6,636,839; 
+        6,778,025; 6,832,358; 6,851,097; 6,928,626; 7,024,652; 7,035,782; 
+        7,085,700; 7,143,021; 7,493,240; 7,571,401.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: buet   Host: cadence   HostID: 7F0100   PID: 23620
+Memory  available: 3.9730 GB  physical: 5.8774 GB
+CPU Type: AMD Ryzen 7 260 w/ Radeon 780M Graphics        
+          Processor PhysicalID CoreID Frequency
+              0         0        0     3792.9
+              1         0        1     3792.9
+              2         1        0     3792.9
+              3         1        1     3792.9
+
+
+Simulating `tb.scs' on cadence at 5:54:43 AM, Wed Dec 9, 2026 (process id: 23620).
+Current working directory: /dev/shm/dvd_pbl_g90/mc_idac.
+Command line:
+    /home/buet/cadence/MMSIM121/tools.lnx86/spectre/bin/32bit/spectre  \
+        tb.scs -format nutascii -raw tb.raw =log spectre.log
+
+Loading /home/buet/cadence/MMSIM121/tools.lnx86/cmi/lib/5.0/libinfineon_sh.so ...
+Loading /home/buet/cadence/MMSIM121/tools.lnx86/cmi/lib/5.0/libphilips_o_sh.so ...
+Loading /home/buet/cadence/MMSIM121/tools.lnx86/cmi/lib/5.0/libphilips_sh.so ...
+Loading /home/buet/cadence/MMSIM121/tools.lnx86/cmi/lib/5.0/libsparam_sh.so ...
+Loading /home/buet/cadence/MMSIM121/tools.lnx86/cmi/lib/5.0/libstmodels_sh.so ...
+Reading file:  /dev/shm/dvd_pbl_g90/mc_idac/tb.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_mos.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_mos_iso.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_resistor.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/resd_va.va
+Reading link:  /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link:  /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file:  /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/rnoise_va.va
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_capacitor.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_diode.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_bipolar.scs
+
+Time for NDB Parsing: CPU = 209.968 ms, elapsed = 194.769 ms.
+Time accumulated: CPU = 209.968 ms, elapsed = 194.769 ms.
+Peak resident memory used = 32.2 Mbytes.
+
+
+Time for Elaboration: CPU = 79.988 ms, elapsed = 80.3821 ms.
+Time accumulated: CPU = 290.955 ms, elapsed = 275.324 ms.
+Peak resident memory used = 35.6 Mbytes.
+
+
+Time for EDB Visiting: CPU = 24.996 ms, elapsed = 24.9531 ms.
+Time accumulated: CPU = 315.951 ms, elapsed = 300.384 ms.
+Peak resident memory used = 36.8 Mbytes.
+
+
+Warning from spectre during initial setup.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56313 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04139 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.87879 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.5957 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.5957 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+Circuit inventory:
+              nodes 56
+            bsim3v3 78    
+          capacitor 2     
+            isource 3     
+           resistor 2     
+            vsource 12    
+
+
+Notice from spectre.
+    71 warnings suppressed.
+
+
+Time for parsing: CPU = 13.997 ms, elapsed = 13.9689 ms.
+Time accumulated: CPU = 329.948 ms, elapsed = 314.471 ms.
+Peak resident memory used = 37.8 Mbytes.
+
+
+*************************************************
+Monte Carlo Analysis `mc': iteration = (1 -> 100)
+*************************************************
+Important parameter values:
+    seed = 2026
+    numbins = 100
+    sampling = standard
+    variations = mismatch
+    firstrun = 1
+    numruns = 100
+    donominal = no
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    Out of 7 defined mismatch parameters, 4 is not referenced. There are 234 mismatch instances.
+
+
+**** Performing monte carlo loop for `mc'
+
+1              0.00% 
+
+Warning from spectre at iteration = 1 during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56233 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0417 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.6043 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.5905 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.2232 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-001_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.....
+Trying `homotopy = gmin'.
+.8......7
+Trying `homotopy = gmin'.
+......6..
+Trying `homotopy = gmin'.
+....5......4......3......2......1......0
+Total time required for dc analysis `mc-001_sw': CPU = 341.948 ms, elapsed = 341.31 ms.
+Time accumulated: CPU = 688.894 ms, elapsed = 673.04 ms.
+Peak resident memory used = 38.7 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+2              1.01% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56336 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04103 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.28687 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.1028 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.003 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-002_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-002_sw': CPU = 282.957 ms, elapsed = 283.017 ms.
+Time accumulated: CPU = 981.85 ms, elapsed = 967.001 ms.
+Peak resident memory used = 38.7 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+3              2.02% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56588 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04007 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.44644 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.469 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.1899 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-003_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.
+Trying `homotopy = gmin'.
+.....8......7.....
+Trying `homotopy = gmin'.
+.6......5......4......3......2......1......0
+Total time required for dc analysis `mc-003_sw': CPU = 320.951 ms, elapsed = 322.25 ms.
+Time accumulated: CPU = 1.3168 s, elapsed = 1.30202 s.
+Peak resident memory used = 38.7 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+4              3.03% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55863 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04058 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.5619 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.1081 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.0411 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-004_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-004_sw': CPU = 292.956 ms, elapsed = 293.105 ms.
+Time accumulated: CPU = 1.62175 s, elapsed = 1.60676 s.
+Peak resident memory used = 38.7 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 4           (3.03 %), step = 1            (1.01 %)
+5              4.04% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56442 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04188 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.93754 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.9917 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.0592 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-005_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-005_sw': CPU = 280.957 ms, elapsed = 281.388 ms.
+Time accumulated: CPU = 1.91471 s, elapsed = 1.89973 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 5           (4.04 %), step = 1            (1.01 %)
+6              5.05% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56124 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03867 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.2448 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.9204 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.573 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-006_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-006_sw': CPU = 294.955 ms, elapsed = 295.306 ms.
+Time accumulated: CPU = 2.22066 s, elapsed = 2.20607 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 6           (5.05 %), step = 1            (1.01 %)
+7              6.06% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56281 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04273 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.51441 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.9567 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.4473 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-007_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-007_sw': CPU = 284.955 ms, elapsed = 285.248 ms.
+Time accumulated: CPU = 2.51762 s, elapsed = 2.50244 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 7           (6.06 %), step = 1            (1.01 %)
+8              7.07% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56211 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04096 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.47611 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.3719 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.467 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-008_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-008_sw': CPU = 598.909 ms, elapsed = 598.737 ms.
+Time accumulated: CPU = 3.12752 s, elapsed = 3.11237 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 8           (7.07 %), step = 1            (1.01 %)
+9              8.08% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56298 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04117 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.88221 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.4843 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.9999 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-009_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.7......6
+Trying `homotopy = gmin'.
+......5......4......3......2......1......0
+Total time required for dc analysis `mc-009_sw': CPU = 388.941 ms, elapsed = 388.472 ms.
+Time accumulated: CPU = 3.52746 s, elapsed = 3.51217 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 9           (8.08 %), step = 1            (1.01 %)
+10             9.09% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56254 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04229 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.42202 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 19.3111 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.624 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-010_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-010_sw': CPU = 301.954 ms, elapsed = 301.174 ms.
+Time accumulated: CPU = 3.83842 s, elapsed = 3.82411 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 10          (9.09 %), step = 1            (1.01 %)
+11            10.10% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56424 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04172 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.71734 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.9728 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.3386 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-011_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+..
+Trying `homotopy = gmin'.
+....9..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7....
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..5......4......3......2......1......0
+Total time required for dc analysis `mc-011_sw': CPU = 478.927 ms, elapsed = 478.396 ms.
+Time accumulated: CPU = 4.32834 s, elapsed = 4.31358 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 11          (10.1 %), step = 1            (1.01 %)
+12            11.11% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5543 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04104 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.58811 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.1102 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.1388 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-012_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+...
+Trying `homotopy = gmin'.
+...9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-012_sw': CPU = 327.951 ms, elapsed = 328.641 ms.
+Time accumulated: CPU = 4.66829 s, elapsed = 4.65397 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 12          (11.1 %), step = 1            (1.01 %)
+13            12.12% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56309 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04085 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.61457 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 19.1866 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 20.1131 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-013_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-013_sw': CPU = 304.953 ms, elapsed = 305.18 ms.
+Time accumulated: CPU = 4.98724 s, elapsed = 4.97249 s.
+Peak resident memory used = 38.8 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 13          (12.1 %), step = 1            (1.01 %)
+14            13.13% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56292 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04145 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.07561 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.8317 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.616 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-014_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.....
+Trying `homotopy = gmin'.
+.8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-014_sw': CPU = 315.952 ms, elapsed = 315.722 ms.
+Time accumulated: CPU = 5.31419 s, elapsed = 5.29975 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 14          (13.1 %), step = 1            (1.01 %)
+15            14.14% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55953 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04135 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.89595 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.0493 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.3119 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-015_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-015_sw': CPU = 606.908 ms, elapsed = 606.714 ms.
+Time accumulated: CPU = 5.9321 s, elapsed = 5.91813 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 15          (14.1 %), step = 1            (1.01 %)
+16            15.15% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56313 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04241 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.34864 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.8647 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.3134 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-016_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-016_sw': CPU = 272.959 ms, elapsed = 273.846 ms.
+Time accumulated: CPU = 6.21705 s, elapsed = 6.20289 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 16          (15.2 %), step = 1            (1.01 %)
+17            16.16% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5557 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04176 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.32647 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.6055 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.8274 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-017_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4....
+Trying `homotopy = gmin'.
+..3......2......1......0
+Total time required for dc analysis `mc-017_sw': CPU = 321.951 ms, elapsed = 321.769 ms.
+Time accumulated: CPU = 6.553 s, elapsed = 6.53851 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 17          (16.2 %), step = 1            (1.01 %)
+18            17.17% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56399 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04068 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.07662 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.8818 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.8122 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-018_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-018_sw': CPU = 299.955 ms, elapsed = 299.872 ms.
+Time accumulated: CPU = 6.86395 s, elapsed = 6.84965 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 18          (17.2 %), step = 1            (1.01 %)
+19            18.18% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55984 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04214 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.70183 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.6412 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.7408 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-019_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-019_sw': CPU = 277.958 ms, elapsed = 277.315 ms.
+Time accumulated: CPU = 7.15291 s, elapsed = 7.13843 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 19          (18.2 %), step = 1            (1.01 %)
+20            19.19% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56495 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04208 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.89989 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.4716 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.5408 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-020_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-020_sw': CPU = 314.953 ms, elapsed = 314.849 ms.
+Time accumulated: CPU = 7.47886 s, elapsed = 7.46457 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 20          (19.2 %), step = 1            (1.01 %)
+21            20.20% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56687 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04163 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 6.94569 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.3559 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.0161 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-021_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-021_sw': CPU = 551.916 ms, elapsed = 551.905 ms.
+Time accumulated: CPU = 8.04578 s, elapsed = 8.03159 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 21          (20.2 %), step = 1            (1.01 %)
+22            21.21% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56633 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04074 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.56917 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.8063 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.6046 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-022_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+.....7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-022_sw': CPU = 432.935 ms, elapsed = 432.748 ms.
+Time accumulated: CPU = 8.49271 s, elapsed = 8.4786 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 22          (21.2 %), step = 1            (1.01 %)
+23            22.22% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.57163 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04303 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.27511 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.7196 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.2534 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-023_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+..
+Trying `homotopy = gmin'.
+....9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7......
+Trying `homotopy = gmin'.
+6......
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-023_sw': CPU = 446.932 ms, elapsed = 447.806 ms.
+Time accumulated: CPU = 8.95364 s, elapsed = 8.93932 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 23          (22.2 %), step = 1            (1.01 %)
+24            23.23% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55889 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04274 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.45483 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.2308 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.3574 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-024_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+..
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+6......5......4......3......2......1......0
+Total time required for dc analysis `mc-024_sw': CPU = 467.929 ms, elapsed = 467.451 ms.
+Time accumulated: CPU = 9.43256 s, elapsed = 9.41837 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 24          (23.2 %), step = 1            (1.01 %)
+25            24.24% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5648 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04112 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.32116 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.2811 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.4999 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-025_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-025_sw': CPU = 319.951 ms, elapsed = 319.995 ms.
+Time accumulated: CPU = 9.76351 s, elapsed = 9.74986 s.
+Peak resident memory used = 38.9 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 25          (24.2 %), step = 1            (1.01 %)
+26            25.25% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56164 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04099 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.21596 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.8596 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.5749 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-026_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-026_sw': CPU = 335.949 ms, elapsed = 337.085 ms.
+Time accumulated: CPU = 10.1125 s, elapsed = 10.0983 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 26          (25.3 %), step = 1            (1.01 %)
+27            26.26% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56112 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03938 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.21367 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.6099 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.7893 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-027_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.
+Trying `homotopy = gmin'.
+.....8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-027_sw': CPU = 355.946 ms, elapsed = 355.913 ms.
+Time accumulated: CPU = 10.4844 s, elapsed = 10.4707 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 27          (26.3 %), step = 1            (1.01 %)
+28            27.27% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.57012 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04223 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.9767 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.5381 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.148 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-028_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-028_sw': CPU = 351.947 ms, elapsed = 351.841 ms.
+Time accumulated: CPU = 10.8493 s, elapsed = 10.8355 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 28          (27.3 %), step = 1            (1.01 %)
+29            28.28% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56523 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04064 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.27691 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.4899 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.796 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-029_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-029_sw': CPU = 295.955 ms, elapsed = 296.54 ms.
+Time accumulated: CPU = 11.1593 s, elapsed = 11.1455 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 29          (28.3 %), step = 1            (1.01 %)
+30            29.29% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56235 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03993 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.0481 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.838 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.2896 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-030_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-030_sw': CPU = 292.955 ms, elapsed = 292.541 ms.
+Time accumulated: CPU = 11.4633 s, elapsed = 11.4494 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 30          (29.3 %), step = 1            (1.01 %)
+31            30.30% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56787 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04308 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.06027 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.679 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.5796 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-031_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-031_sw': CPU = 294.955 ms, elapsed = 294.551 ms.
+Time accumulated: CPU = 11.7692 s, elapsed = 11.7556 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 31          (30.3 %), step = 1            (1.01 %)
+32            31.31% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56178 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04118 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.9778 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.3448 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.1396 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-032_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-032_sw': CPU = 586.911 ms, elapsed = 585.899 ms.
+Time accumulated: CPU = 12.3671 s, elapsed = 12.3542 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 32          (31.3 %), step = 1            (1.01 %)
+33            32.32% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56547 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04033 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.59652 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.3016 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.7491 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-033_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-033_sw': CPU = 324.951 ms, elapsed = 325.026 ms.
+Time accumulated: CPU = 12.7051 s, elapsed = 12.6914 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 33          (32.3 %), step = 1            (1.01 %)
+34            33.33% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5609 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0419 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.53145 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.5736 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.0178 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-034_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....9...
+Trying `homotopy = gmin'.
+...8.....
+Trying `homotopy = gmin'.
+.7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-034_sw': CPU = 361.945 ms, elapsed = 361.568 ms.
+Time accumulated: CPU = 13.079 s, elapsed = 13.0657 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 34          (33.3 %), step = 1            (1.01 %)
+35            34.34% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56808 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04099 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.38347 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.3852 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.651 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-035_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-035_sw': CPU = 288.956 ms, elapsed = 290.032 ms.
+Time accumulated: CPU = 13.38 s, elapsed = 13.3671 s.
+Peak resident memory used = 39 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 35          (34.3 %), step = 1            (1.01 %)
+36            35.35% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5601 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04141 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.22549 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.2406 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.6013 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-036_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.....
+Trying `homotopy = gmin'.
+.8......7
+Trying `homotopy = gmin'.
+......6..
+Trying `homotopy = gmin'.
+....5......4......3......2......1......0
+Total time required for dc analysis `mc-036_sw': CPU = 348.947 ms, elapsed = 348.923 ms.
+Time accumulated: CPU = 13.7409 s, elapsed = 13.7278 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 36          (35.4 %), step = 1            (1.01 %)
+37            36.36% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56061 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04062 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.34673 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.4752 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.0178 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-037_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-037_sw': CPU = 307.952 ms, elapsed = 307.693 ms.
+Time accumulated: CPU = 14.0609 s, elapsed = 14.0476 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 37          (36.4 %), step = 1            (1.01 %)
+38            37.37% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56694 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04125 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.24545 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.3016 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.6759 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-038_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-038_sw': CPU = 295.955 ms, elapsed = 295.173 ms.
+Time accumulated: CPU = 14.3678 s, elapsed = 14.3541 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 38          (37.4 %), step = 1            (1.01 %)
+39            38.38% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56553 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04115 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.40117 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.8369 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.6089 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-039_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-039_sw': CPU = 306.954 ms, elapsed = 307.609 ms.
+Time accumulated: CPU = 14.6858 s, elapsed = 14.6728 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 39          (38.4 %), step = 1            (1.01 %)
+40            39.39% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56129 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04108 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.06957 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 19.0645 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 21.1477 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-040_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-040_sw': CPU = 286.956 ms, elapsed = 286.759 ms.
+Time accumulated: CPU = 14.9847 s, elapsed = 14.9712 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 40          (39.4 %), step = 1            (1.01 %)
+41            40.40% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55472 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04322 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.03733 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.6271 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.4794 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-041_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-041_sw': CPU = 300.954 ms, elapsed = 300.809 ms.
+Time accumulated: CPU = 15.2967 s, elapsed = 15.2831 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 41          (40.4 %), step = 1            (1.01 %)
+42            41.41% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.57288 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04108 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.06307 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.0606 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 19.6169 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-042_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-042_sw': CPU = 291.956 ms, elapsed = 291.625 ms.
+Time accumulated: CPU = 15.5986 s, elapsed = 15.586 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 42          (41.4 %), step = 1            (1.01 %)
+43            42.42% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56034 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04035 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.2764 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.5742 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.9128 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-043_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-043_sw': CPU = 298.955 ms, elapsed = 298.369 ms.
+Time accumulated: CPU = 15.9086 s, elapsed = 15.8954 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 43          (42.4 %), step = 1            (1.01 %)
+44            43.43% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56948 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04421 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.7231 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.9678 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.2654 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-044_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-044_sw': CPU = 279.957 ms, elapsed = 280.231 ms.
+Time accumulated: CPU = 16.2025 s, elapsed = 16.1893 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 44          (43.4 %), step = 1            (1.01 %)
+45            44.44% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56355 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04153 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.45851 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 18.932 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.2761 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-045_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-045_sw': CPU = 328.95 ms, elapsed = 328.722 ms.
+Time accumulated: CPU = 16.5435 s, elapsed = 16.5306 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 45          (44.4 %), step = 1            (1.01 %)
+46            45.45% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.564 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04145 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.20779 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.8624 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 20.2027 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-046_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+.....7
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..6
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-046_sw': CPU = 512.922 ms, elapsed = 513.459 ms.
+Time accumulated: CPU = 17.0684 s, elapsed = 17.0557 s.
+Peak resident memory used = 39.1 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 46          (45.5 %), step = 1            (1.01 %)
+47            46.46% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56603 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04148 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.04332 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 21.3311 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.7357 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-047_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-047_sw': CPU = 566.914 ms, elapsed = 566.299 ms.
+Time accumulated: CPU = 17.6463 s, elapsed = 17.6339 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 47          (46.5 %), step = 1            (1.01 %)
+48            47.47% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56662 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04128 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.6528 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 19.4991 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.6666 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-048_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-048_sw': CPU = 299.954 ms, elapsed = 300.641 ms.
+Time accumulated: CPU = 17.9583 s, elapsed = 17.9461 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 48          (47.5 %), step = 1            (1.01 %)
+49            48.48% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56234 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04237 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.02215 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.7347 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.5693 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-049_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-049_sw': CPU = 298.955 ms, elapsed = 299.039 ms.
+Time accumulated: CPU = 18.2682 s, elapsed = 18.256 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 49          (48.5 %), step = 1            (1.01 %)
+50            49.49% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56256 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04015 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.47665 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.6242 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.5295 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-050_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-050_sw': CPU = 321.951 ms, elapsed = 321.93 ms.
+Time accumulated: CPU = 18.6012 s, elapsed = 18.589 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 50          (49.5 %), step = 1            (1.01 %)
+51            50.51% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5611 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03905 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.94598 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.1366 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.4635 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-051_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-051_sw': CPU = 448.932 ms, elapsed = 448.634 ms.
+Time accumulated: CPU = 19.0611 s, elapsed = 19.0493 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 51          (50.5 %), step = 1            (1.01 %)
+52            51.52% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56301 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04177 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.65318 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 13.415 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.3854 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-052_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-052_sw': CPU = 325.95 ms, elapsed = 325.604 ms.
+Time accumulated: CPU = 19.3981 s, elapsed = 19.3865 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 52          (51.5 %), step = 1            (1.01 %)
+53            52.53% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56138 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04374 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.58578 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.3802 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.1696 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-053_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-053_sw': CPU = 321.951 ms, elapsed = 321.062 ms.
+Time accumulated: CPU = 19.731 s, elapsed = 19.7186 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 53          (52.5 %), step = 1            (1.01 %)
+54            53.54% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56652 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04096 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.18582 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.28 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 19.0114 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-054_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-054_sw': CPU = 297.955 ms, elapsed = 297.515 ms.
+Time accumulated: CPU = 20.04 s, elapsed = 20.0279 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 54          (53.5 %), step = 1            (1.01 %)
+55            54.55% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56098 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04103 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.23024 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.304 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.7981 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-055_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-055_sw': CPU = 308.953 ms, elapsed = 307.881 ms.
+Time accumulated: CPU = 20.3599 s, elapsed = 20.3479 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 55          (54.5 %), step = 1            (1.01 %)
+56            55.56% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55962 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04043 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.17095 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.8539 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.2672 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-056_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8...
+Trying `homotopy = gmin'.
+...7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-056_sw': CPU = 312.952 ms, elapsed = 312.171 ms.
+Time accumulated: CPU = 20.6829 s, elapsed = 20.6711 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 56          (55.6 %), step = 1            (1.01 %)
+57            56.57% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56131 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04057 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.08522 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.4383 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.513 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-057_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-057_sw': CPU = 311.952 ms, elapsed = 312.354 ms.
+Time accumulated: CPU = 21.0078 s, elapsed = 20.996 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 57          (56.6 %), step = 1            (1.01 %)
+58            57.58% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56248 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04293 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.4747 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.8849 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.4953 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-058_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-058_sw': CPU = 314.952 ms, elapsed = 314.538 ms.
+Time accumulated: CPU = 21.3348 s, elapsed = 21.3225 s.
+Peak resident memory used = 39.2 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 58          (57.6 %), step = 1            (1.01 %)
+59            58.59% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55588 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04126 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.58904 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.6803 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.7507 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-059_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+...
+Trying `homotopy = gmin'.
+...9.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.8......7
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.6..
+Trying `homotopy = gmin'.
+....5......4......3......2......1......0
+Total time required for dc analysis `mc-059_sw': CPU = 395.94 ms, elapsed = 396.13 ms.
+Time accumulated: CPU = 21.7417 s, elapsed = 21.7301 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 59          (58.6 %), step = 1            (1.01 %)
+60            59.60% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55992 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04031 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.21859 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.1729 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.5621 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-060_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-060_sw': CPU = 358.945 ms, elapsed = 359.355 ms.
+Time accumulated: CPU = 22.1126 s, elapsed = 22.1004 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 60          (59.6 %), step = 1            (1.01 %)
+61            60.61% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55899 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04077 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.45224 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.9061 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.9443 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-061_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+......9.
+Trying `homotopy = gmin'.
+.....8......7.....
+Trying `homotopy = gmin'.
+.6......5......4......3......2......1......0
+Total time required for dc analysis `mc-061_sw': CPU = 347.947 ms, elapsed = 347.942 ms.
+Time accumulated: CPU = 22.4736 s, elapsed = 22.462 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 61          (60.6 %), step = 1            (1.01 %)
+62            61.62% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56422 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04024 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.13958 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.2028 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.2304 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-062_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-062_sw': CPU = 312.953 ms, elapsed = 313.412 ms.
+Time accumulated: CPU = 22.8065 s, elapsed = 22.7945 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 62          (61.6 %), step = 1            (1.01 %)
+63            62.63% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56539 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04198 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.60632 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.584 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.7216 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-063_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7.....
+Trying `homotopy = gmin'.
+.6......5......4......3......2......1......0
+Total time required for dc analysis `mc-063_sw': CPU = 349.946 ms, elapsed = 348.753 ms.
+Time accumulated: CPU = 23.1695 s, elapsed = 23.1574 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 63          (62.6 %), step = 1            (1.01 %)
+64            63.64% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56291 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04144 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.60832 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.5486 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.0068 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-064_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-064_sw': CPU = 331.949 ms, elapsed = 331.335 ms.
+Time accumulated: CPU = 23.5134 s, elapsed = 23.5016 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 64          (63.6 %), step = 1            (1.01 %)
+65            64.65% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56226 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04054 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.08357 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.6779 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.0656 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-065_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9...
+Trying `homotopy = gmin'.
+...8......7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-065_sw': CPU = 370.944 ms, elapsed = 370.344 ms.
+Time accumulated: CPU = 23.8954 s, elapsed = 23.8846 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 65          (64.6 %), step = 1            (1.01 %)
+66            65.66% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56192 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0389 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.24035 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.7845 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.0808 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-066_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-066_sw': CPU = 289.956 ms, elapsed = 289.019 ms.
+Time accumulated: CPU = 24.1973 s, elapsed = 24.1857 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 66          (65.7 %), step = 1            (1.01 %)
+67            66.67% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5619 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04071 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.7343 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.0582 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.8767 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-067_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.....
+Trying `homotopy = gmin'.
+.8......7
+Trying `homotopy = gmin'.
+......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-067_sw': CPU = 359.946 ms, elapsed = 359.089 ms.
+Time accumulated: CPU = 24.5683 s, elapsed = 24.5563 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 67          (66.7 %), step = 1            (1.01 %)
+68            67.68% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56697 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03872 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.6946 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.6559 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.9912 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-068_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-068_sw': CPU = 682.896 ms, elapsed = 682.775 ms.
+Time accumulated: CPU = 25.2612 s, elapsed = 25.2503 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 68          (67.7 %), step = 1            (1.01 %)
+69            68.69% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56666 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0422 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.78015 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.6243 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.5932 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-069_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-069_sw': CPU = 570.913 ms, elapsed = 570.305 ms.
+Time accumulated: CPU = 25.8431 s, elapsed = 25.8322 s.
+Peak resident memory used = 39.3 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 69          (68.7 %), step = 1            (1.01 %)
+70            69.70% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56753 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0407 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.94351 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.3622 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.8023 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-070_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-070_sw': CPU = 443.932 ms, elapsed = 444.282 ms.
+Time accumulated: CPU = 26.3 s, elapsed = 26.2888 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 70          (69.7 %), step = 1            (1.01 %)
+71            70.71% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55678 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04139 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.56789 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.9656 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.9038 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-071_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-071_sw': CPU = 441.932 ms, elapsed = 442.293 ms.
+Time accumulated: CPU = 26.7539 s, elapsed = 26.7436 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 71          (70.7 %), step = 1            (1.01 %)
+72            71.72% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56365 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0419 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.48841 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.6871 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.0999 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-072_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-072_sw': CPU = 294.955 ms, elapsed = 295.545 ms.
+Time accumulated: CPU = 27.0609 s, elapsed = 27.0508 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 72          (71.7 %), step = 1            (1.01 %)
+73            72.73% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56984 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04277 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.61342 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.7917 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.4854 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-073_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+...
+Trying `homotopy = gmin'.
+...9.....
+Trying `homotopy = gmin'.
+.8......7
+Trying `homotopy = gmin'.
+......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-073_sw': CPU = 368.944 ms, elapsed = 368.919 ms.
+Time accumulated: CPU = 27.4418 s, elapsed = 27.4314 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 73          (72.7 %), step = 1            (1.01 %)
+74            73.74% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56622 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03973 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.07196 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.3016 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.7167 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-074_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-074_sw': CPU = 300.954 ms, elapsed = 300.859 ms.
+Time accumulated: CPU = 27.7558 s, elapsed = 27.7447 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 74          (73.7 %), step = 1            (1.01 %)
+75            74.75% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56583 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04227 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.14926 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.1936 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.4597 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-075_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8...
+Trying `homotopy = gmin'.
+...7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-075_sw': CPU = 315.952 ms, elapsed = 315.703 ms.
+Time accumulated: CPU = 28.0827 s, elapsed = 28.0728 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 75          (74.7 %), step = 1            (1.01 %)
+76            75.76% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5649 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04181 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.93164 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.1371 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.1574 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-076_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-076_sw': CPU = 315.952 ms, elapsed = 315.64 ms.
+Time accumulated: CPU = 28.4107 s, elapsed = 28.3997 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 76          (75.8 %), step = 1            (1.01 %)
+77            76.77% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56045 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04378 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.32282 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.9048 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.0045 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-077_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-077_sw': CPU = 302.954 ms, elapsed = 303.639 ms.
+Time accumulated: CPU = 28.7276 s, elapsed = 28.7164 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 77          (76.8 %), step = 1            (1.01 %)
+78            77.78% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56084 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04082 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.60481 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.6764 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 13.7689 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-078_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+.9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..8..
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+7....
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+...
+Trying `homotopy = gmin'.
+..5......4......3......2......1......0
+Total time required for dc analysis `mc-078_sw': CPU = 534.918 ms, elapsed = 534.475 ms.
+Time accumulated: CPU = 29.2715 s, elapsed = 29.2623 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 78          (77.8 %), step = 1            (1.01 %)
+79            78.79% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56255 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03984 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.3402 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.9696 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.7217 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-079_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-079_sw': CPU = 294.956 ms, elapsed = 295.888 ms.
+Time accumulated: CPU = 29.5795 s, elapsed = 29.5703 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 79          (78.8 %), step = 1            (1.01 %)
+80            79.80% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56387 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04095 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.23914 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 14.7661 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 19.048 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-080_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-080_sw': CPU = 339.948 ms, elapsed = 339.991 ms.
+Time accumulated: CPU = 29.9334 s, elapsed = 29.9236 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 80          (79.8 %), step = 1            (1.01 %)
+81            80.81% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56092 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04171 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.19033 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.4676 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.0083 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-081_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-081_sw': CPU = 302.954 ms, elapsed = 302.688 ms.
+Time accumulated: CPU = 30.2484 s, elapsed = 30.2384 s.
+Peak resident memory used = 39.4 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 81          (80.8 %), step = 1            (1.01 %)
+82            81.82% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5664 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.03982 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.11314 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.0846 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.7605 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-082_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-082_sw': CPU = 299.955 ms, elapsed = 300.768 ms.
+Time accumulated: CPU = 30.5634 s, elapsed = 30.5536 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 82          (81.8 %), step = 1            (1.01 %)
+83            82.83% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56053 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04219 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.53334 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 18.0933 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.6295 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-083_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-083_sw': CPU = 453.931 ms, elapsed = 453.544 ms.
+Time accumulated: CPU = 31.0283 s, elapsed = 31.0182 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 83          (82.8 %), step = 1            (1.01 %)
+84            83.84% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56463 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04171 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.34761 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.2277 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.2443 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-084_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.8
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.7...
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-084_sw': CPU = 495.925 ms, elapsed = 495.991 ms.
+Time accumulated: CPU = 31.5352 s, elapsed = 31.526 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 84          (83.8 %), step = 1            (1.01 %)
+85            84.85% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56353 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04192 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.03959 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.2924 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.8384 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-085_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-085_sw': CPU = 293.955 ms, elapsed = 293.574 ms.
+Time accumulated: CPU = 31.8432 s, elapsed = 31.8334 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 85          (84.8 %), step = 1            (1.01 %)
+86            85.86% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56582 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04182 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.4784 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.2812 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.2428 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-086_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-086_sw': CPU = 297.955 ms, elapsed = 298.279 ms.
+Time accumulated: CPU = 32.1551 s, elapsed = 32.1454 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 86          (85.9 %), step = 1            (1.01 %)
+87            86.87% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56014 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.0403 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.92911 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.4575 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.0233 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-087_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-087_sw': CPU = 300.953 ms, elapsed = 300.321 ms.
+Time accumulated: CPU = 32.4681 s, elapsed = 32.4578 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 87          (86.9 %), step = 1            (1.01 %)
+88            87.88% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56408 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04037 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.62928 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.8768 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.815 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-088_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+....
+Trying `homotopy = gmin'.
+.7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+......5......4......3......2......1......0
+Total time required for dc analysis `mc-088_sw': CPU = 425.935 ms, elapsed = 426.174 ms.
+Time accumulated: CPU = 32.905 s, elapsed = 32.8952 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 88          (87.9 %), step = 1            (1.01 %)
+89            88.89% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56709 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04232 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.90908 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.8436 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.9805 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-089_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+9...
+Trying `homotopy = gmin'.
+...8.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+.7...
+Trying `homotopy = gmin'.
+...6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-089_sw': CPU = 473.928 ms, elapsed = 474.186 ms.
+Time accumulated: CPU = 33.3929 s, elapsed = 33.3832 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 89          (88.9 %), step = 1            (1.01 %)
+90            89.90% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55952 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04164 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.43694 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 19.4875 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.3431 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-090_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-090_sw': CPU = 330.949 ms, elapsed = 330.317 ms.
+Time accumulated: CPU = 33.7349 s, elapsed = 33.7257 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 90          (89.9 %), step = 1            (1.01 %)
+91            90.91% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56561 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04189 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 9.11805 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.0804 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.675 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-091_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7.....
+Trying `homotopy = gmin'.
+.6......5......4......3......2......1......0
+Total time required for dc analysis `mc-091_sw': CPU = 343.947 ms, elapsed = 343.496 ms.
+Time accumulated: CPU = 34.0908 s, elapsed = 34.0812 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 91          (90.9 %), step = 1            (1.01 %)
+92            91.92% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56406 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04042 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.52656 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.2747 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.978 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-092_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-092_sw': CPU = 342.948 ms, elapsed = 342.996 ms.
+Time accumulated: CPU = 34.4458 s, elapsed = 34.4365 s.
+Peak resident memory used = 39.5 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 92          (91.9 %), step = 1            (1.01 %)
+93            92.93% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.5598 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04088 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.68666 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 18.429 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 17.3007 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-093_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-093_sw': CPU = 326.95 ms, elapsed = 326.67 ms.
+Time accumulated: CPU = 34.7867 s, elapsed = 34.777 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 93          (92.9 %), step = 1            (1.01 %)
+94            93.94% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56061 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04252 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.31464 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 19.5565 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.2834 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-094_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+...
+Trying `homotopy = gmin'.
+...9.....
+Trying `homotopy = gmin'.
+.8......7
+Trying `homotopy = gmin'.
+......6..
+Trying `homotopy = gmin'.
+....5......4......3......2......1......0
+Total time required for dc analysis `mc-094_sw': CPU = 396.94 ms, elapsed = 396.834 ms.
+Time accumulated: CPU = 35.1946 s, elapsed = 35.1857 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 94          (93.9 %), step = 1            (1.01 %)
+95            94.95% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56453 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04119 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.62948 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 18.349 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.4649 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-095_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-095_sw': CPU = 326.949 ms, elapsed = 327.34 ms.
+Time accumulated: CPU = 35.5336 s, elapsed = 35.5246 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 95          (94.9 %), step = 1            (1.01 %)
+96            95.96% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56546 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04193 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.3064 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 18.888 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 19.4536 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-096_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+.
+Trying `homotopy = gmin'.
+.....9
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..8
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+7..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+6.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+....5......4......3......2......1......0
+Total time required for dc analysis `mc-096_sw': CPU = 521.921 ms, elapsed = 522.379 ms.
+Time accumulated: CPU = 36.0675 s, elapsed = 36.0589 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 96            (96 %), step = 1            (1.01 %)
+97            96.97% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55921 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04083 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.53926 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 17.8009 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 15.9447 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-097_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7....
+Trying `homotopy = gmin'.
+..6......5......4......3......2......1......0
+Total time required for dc analysis `mc-097_sw': CPU = 337.948 ms, elapsed = 337.386 ms.
+Time accumulated: CPU = 36.4165 s, elapsed = 36.4079 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 97            (97 %), step = 1            (1.01 %)
+98            97.98% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.56558 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04249 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 7.77614 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 15.1275 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 16.6619 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-098_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9......8......7......6......5......4......3......2......1......0
+Total time required for dc analysis `mc-098_sw': CPU = 318.951 ms, elapsed = 319.23 ms.
+Time accumulated: CPU = 36.7514 s, elapsed = 36.742 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 98            (98 %), step = 1            (1.01 %)
+99            98.99% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.57073 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04214 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.15076 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16.2954 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 18.7446 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-099_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+....9..
+Trying `homotopy = gmin'.
+....8..
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+.
+Trying `homotopy = gmin'.
+..7....
+Trying `homotopy = gmin'.
+..6....
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+5......4......3......2......1......0
+Total time required for dc analysis `mc-099_sw': CPU = 476.928 ms, elapsed = 477.526 ms.
+Time accumulated: CPU = 37.2403 s, elapsed = 37.2317 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 99            (99 %), step = 1            (1.01 %)
+100          100.00% 
+
+Warning from spectre during Monte Carlo analysis `mc'.
+    WARNING (CMI-2477): X1.UP4.MSW: `Rds' = 1.55844 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.UP4.MCS: `Rds' = 1.04037 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P2: `Rds' = 8.0478 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P0: `Rds' = 16 uOhm is less than 0.001. Set to 0.
+    WARNING (CMI-2477): X1.DP4.P1: `Rds' = 14.3159 uOhm is less than 0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+*******************************************
+DC Analysis `mc-100_sw': code = (-31 -> 31)
+*******************************************
+Important parameter values:
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    gmindc = 1 pS
+......9.
+Trying `homotopy = gmin'.
+..
+Trying `homotopy = gmin'.
+...8......7.....
+Trying `homotopy = gmin'.
+.6
+Trying `homotopy = gmin'.
+.....
+Trying `homotopy = gmin'.
+.5......4......3......2......1......0
+Total time required for dc analysis `mc-100_sw': CPU = 406.939 ms, elapsed = 405.522 ms.
+Time accumulated: CPU = 37.6583 s, elapsed = 37.6496 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Notice from spectre during Monte Carlo analysis `mc'.
+    2427 warnings suppressed.
+
+    mc: iteration = 100          (100 %), step = 1            (1.01 %)
+Total time required for montecarlo analysis `mc': CPU = 37.3373 s, elapsed = 37.344 s.
+Time accumulated: CPU = 37.6673 s, elapsed = 37.6587 s.
+Peak resident memory used = 39.6 Mbytes.
+
+
+Aggregate audit (5:55:21 AM, Wed Dec 9, 2026):
+Time used: CPU = 37.7 s, elapsed = 37.7 s, util. = 100%.
+Time spent in licensing: elapsed = 154 ms.
+Peak memory used = 39.6 Mbytes.
+Simulation started at: 5:54:43 AM, Wed Dec 9, 2026, ended at: 5:55:21 AM, Wed Dec 9, 2026, with elapsed time (wall clock): 37.7 s.
+spectre completes with 0 errors, 505 warnings, and 102 notices.

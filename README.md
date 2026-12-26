@@ -57,7 +57,7 @@ All numbers come from the run logs in each block folder (`results/`, `logs/`, `o
 
 ## Known limitations (read before presenting)
 
-- **Phase detector.** The SSPD schematic in this repository is the first placeholder, **not** the circuit used in the transistor-level closed loop and **not** Team 3's design. The working detector exists only as a netlist (`09_handover_controller_and_system/netlists/loop_TT.scs`).
+- **Phase detector.** The SSPD in `06_phase_detector_sspd` is the first placeholder, **not** the circuit used in the transistor-level closed loop and **not** Team 3's design. The core of the working detector is the cell `sspd_loop` in [`design_files/2_Virtuoso_Library`](design_files/2_Virtuoso_Library). Its AC coupling and output switches exist only in the netlist (`09_handover_controller_and_system/netlists/loop_TT.scs`).
 - **Oscillator start-up is untested.** Every oscillator simulation forces an initial state. A similar 4-stage ring in another build stayed stuck in 30 of 66 supply-ramp cases until a restart circuit was added. Run a supply ramp before relying on it.
 - **Handover logic (from reading `handover_fsm.v`).** `com_qsspd` is used without a synchroniser, and the outputs to the analog side (`ssl_en`, `r1_byp` and others) are decoded combinationally from the state, so they could glitch. The simulations do not show either.
 - **Slow corner** misses the oscillator fine gain, the band step, the current DAC drift and the -150 MHz recovery.
@@ -83,6 +83,7 @@ All numbers come from the run logs in each block folder (`results/`, `logs/`, `o
 | [`FLL`](FLL) | System view: TDC-assisted frequency loop | how the blocks work together, results in the whole system |
 | [`SSPLL`](SSPLL) | System view: sub-sampling PLL (Team 3) | phase loop, handover, transistor-level closed loop |
 | [`IDAC`](IDAC) | System view: current DAC and controller | interface, analog and digital sides, results |
+| [`design_files`](design_files) | Editable design files, sorted by tool | Verilog, Virtuoso library, Spectre netlists, analog and digital GDS, scripts, results |
 | [`common`](common) | Shared | schematic generator, flow scripts, gate-level logs |
 | [`docs`](docs) | Documents | architecture, reports, project plan |
 

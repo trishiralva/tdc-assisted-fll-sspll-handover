@@ -2,7 +2,7 @@
 
 **What it is.** The phase detector of the sub-sampling PLL (Team 3's block). It samples the 2.4 GHz oscillator with the reference clock and turns the sampled error into a current for the loop filter.
 
-> **Important.** The schematic here is the **first placeholder**, kept for reference. It is **not** the circuit used in the closed loop and **not** Team 3's design. The working version exists only as a netlist (`../09_handover_controller_and_system/netlists/loop_TT.scs`, written by `scripts/loop.py`) and has no Virtuoso schematic.
+> **Important.** The schematic here is the **first placeholder**, kept for reference. It is **not** the circuit used in the closed loop and **not** Team 3's design. The working version is a netlist (`../09_handover_controller_and_system/netlists/loop_TT.scs`, written by `scripts/loop.py`) whose core is drawn as the cell `sspd_loop` in `../design_files/2_Virtuoso_Library`.
 
 ## Circuit and how it works (placeholder)
 

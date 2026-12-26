@@ -2,7 +2,7 @@
 
 After the FLL has put the oscillator within about 1 MHz of 2.4 GHz, the sub-sampling PLL locks its **phase** to the reference. A sub-sampling detector samples the fast oscillator waveform directly with the slow reference clock, with no divider in the loop, which keeps in-band phase noise low.
 
-> **Status.** The SSPD schematic in this repository is the first placeholder. It is not the circuit used in the closed-loop run and **not Team 3's design**. The working detector exists only as a netlist.
+> **Status.** The SSPD schematic in this repository is the first placeholder. It is not the circuit used in the closed-loop run and **not Team 3's design**. The working detector is a netlist, with its core drawn as `sspd_loop` in `../design_files/2_Virtuoso_Library`.
 
 ## The loop
 
@@ -48,4 +48,4 @@ See the table in [`06_phase_detector_sspd`](../06_phase_detector_sspd/README.md)
 
 - Replace the placeholder with Team 3's detector and re-run the closed loop.
 - Register `com_qsspd` (it has no synchroniser) and the FSM outputs to the analog side (they are decoded combinationally and could glitch).
-- The phase detector has no Virtuoso schematic of its working version.
+- Only the core of the working phase detector has a Virtuoso schematic (`sspd_loop`). Its AC coupling and output switches do not.

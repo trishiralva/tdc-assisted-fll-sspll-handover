@@ -1,0 +1,23 @@
+div32         5 inst  same as simulated in 0 of 0 netlists; closed loop: n/a
+drv_n         4 inst  same as simulated in 34 of 34 netlists; closed loop: MATCH
+drv_p         6 inst  same as simulated in 34 of 34 netlists; closed loop: MATCH
+idac_core    87 inst  same as simulated in 34 of 34 netlists; closed loop: MATCH
+inv           2 inst  same as simulated in 45 of 53 netlists; closed loop: MATCH
+      sro_tune_FF_0_38.scs ['MN w sim=0.25u sch=(500.0n)', 'MP w sim=0.5u sch=(1u)']
+      sro_tune_FF_0_66.scs ['MN w sim=0.25u sch=(500.0n)', 'MP w sim=0.5u sch=(1u)']
+loop_filter   7 inst  same as simulated in 3 of 3 netlists; closed loop: MATCH
+ring7        43 inst  same as simulated in 8 of 8 netlists; closed loop: n/a
+saff         19 inst  same as simulated in 1 of 1 netlists; closed loop: n/a
+sro_v        39 inst  same as simulated in 42 of 53 netlists; closed loop: MATCH
+      quick_0.scs ['MBIAS0 w sim=1.2u sch=(2.4u)', 'MPB w sim=1.2u sch=(2.4u)', 'MPB m sim=17 sch=(15)*(1)']
+      quick_16.scs ['MBIAS0 w sim=1.2u sch=(2.4u)', 'MPB w sim=1.2u sch=(2.4u)', 'MPB m sim=17 sch=(15)*(1)']
+sspd         13 inst  same as simulated in 9 of 11 netlists; closed loop: ['SNp w sim=1u sch=(4u)', 'SPp w sim=2u sch=(8u)', 'CSp c sim=1e-14 sch=20f', 'SNn w sim=1u sch=(4u)', 'SPn w sim=2u sch=(8u)', 'CSn c sim=1e-14 sch=20f']
+      pdchar.scs ['SNp w sim=1u sch=(4u)', 'SPp w sim=2u sch=(8u)', 'CSp c sim=1e-14 sch=20f']
+sspd_loop    13 inst  same as simulated in 1 of 1 netlists; closed loop: MATCH
+stage         8 inst  same as simulated in 46 of 56 netlists; closed loop: MATCH
+      quick_0.scs ['MNLP w sim=0.35u sch=(250.00n)', 'MPLP w sim=0.7u sch=(500.0n)', 'MNLN w sim=0.35u sch=(250.00n)']
+      quick_16.scs ['MNLP w sim=0.35u sch=(250.00n)', 'MPLP w sim=0.7u sch=(500.0n)', 'MNLN w sim=0.35u sch=(250.00n)']
+tapinv        2 inst  same as simulated in 42 of 42 netlists; closed loop: MATCH
+tspc2        11 inst  same as simulated in 11 of 11 netlists; closed loop: MATCH
+unit_n        2 inst  same as simulated in 34 of 34 netlists; closed loop: MATCH
+unit_p        2 inst  same as simulated in 34 of 34 netlists; closed loop: MATCH
