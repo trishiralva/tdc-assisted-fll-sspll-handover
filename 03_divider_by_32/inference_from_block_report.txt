@@ -1,0 +1,6 @@
+3. Divide-by-32 (five TSPC divide-by-2 cells)
+
+- fdiv is a clean 50 % square wave at one thirty-second of the input. It is the clock of the fast digital logic.
+- Ratio is exactly 32 at 1.6, 2.4 and 3.4 GHz input, at all three corners (9 of 9 runs). Duty 50.1 to 50.5 %.
+- Supply current 92 to 245 uA, rising with input frequency.
+- Frequencies above 3.4 GHz were not tried, although the fast-corner oscillator can reach 4.83 GHz.

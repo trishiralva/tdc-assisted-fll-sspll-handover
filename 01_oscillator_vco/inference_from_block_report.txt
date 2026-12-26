@@ -1,0 +1,8 @@
+1. Oscillator (SRO-V, 2.4 GHz ring)
+
+- The ring oscillates: ckp is a rail-to-rail square wave and p2 / p4 are shifted copies of each other (the quadrature taps).
+- 2.4 GHz is inside the band range at every corner: typical 1.87 to 3.92 GHz, slow 1.45 to 2.48 GHz, fast 2.16 to 4.83 GHz. The slow corner has very little margin.
+- Fine gain: 168 MHz/V typical meets the 150 MHz/V +/- 30 % target. Slow (26) and fast (253) FAIL.
+- Band step near 2.4 GHz is 78 MHz: FAILS the 30 to 60 MHz target. Output duty cycle 49.5 to 51.3 %.
+- Phase noise at 2.46 GHz: -75.0 dBc/Hz at 1 MHz offset, -96.4 dBc/Hz at 10 MHz. Mismatch Monte Carlo: 2.443 GHz +/- 0.048, all 50 runs oscillate.
+- NOT TESTED: cold power-up. Every oscillator netlist forces a starting state (ic on p1 / n1). In the other build of this project on this PC (a similar 4-stage ring, different sizing), 30 of 66 supply-ramp cases stayed stuck until a restart circuit was added, so test a supply ramp before relying on it.

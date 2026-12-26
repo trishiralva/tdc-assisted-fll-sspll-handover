@@ -1,0 +1,6 @@
+7. TDC digital logic (tdc_slot, tdc_readout, tdc_cal)
+
+- One measurement takes four F_DIV cycles. The code stays at 533, equal to the frequency word, while the loop is locked.
+- Readout unit test: 3002 checks, 0 errors, including counters read one count early or late.
+- Calibration steps each trim word 16, 24, 20, 18, 17, 16 and ends with counts of 14213 (low speed, target 14213) and frequency word 533. It takes about 22 us, most of the power-up time.
+- The typical-corner model is built so that trim 16 is the right answer: this shows the search logic works, not the accuracy of the analog trim.

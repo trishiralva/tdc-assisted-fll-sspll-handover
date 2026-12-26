@@ -1,0 +1,5 @@
+5. Loop filter (76.5 pF, with preset switch)
+
+- The preset brings VCTRL to mid-supply, within 1 % in 60 ns. After release the voltage ramps linearly.
+- A 60 uA step gives 0.783 V/us, so the capacitance is 76.6 pF (target 76.5 pF).
+- The resistors and capacitors are ideal parts (analogLib); there is no layout of this block.

@@ -1,0 +1,30 @@
+simulator('spectre)
+design("SRO_TDC_FLL_G90" "sro_v" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST sro_v %s
+" n)
+design("SRO_TDC_FLL_G90" "idac_core" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST idac_core %s
+" n)
+design("SRO_TDC_FLL_G90" "div32" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST div32 %s
+" n)
+design("SRO_TDC_FLL_G90" "ring7" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST ring7 %s
+" n)
+design("SRO_TDC_FLL_G90" "saff" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST saff %s
+" n)
+design("SRO_TDC_FLL_G90" "loop_filter" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST loop_filter %s
+" n)
+design("SRO_TDC_FLL_G90" "sspd" "schematic")
+n = createNetlist(?recreateAll t ?display nil)
+printf("NETLIST sspd %s
+" n)
+exit()

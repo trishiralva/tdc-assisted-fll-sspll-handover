@@ -1,0 +1,6 @@
+8. Frequency-lock controllers (fll_ctrl, idac_ctrl, idac_err_dec)
+
+- Error decoder: 20000 random checks, 0 errors. Closed loop: 12 cases, 0 failures.
+- With gain x0.5 every case locks in 8 to 10 updates (427 to 533 ns). With gain x1.0 one case needs 51 updates (2.72 us). dig_top uses x0.5.
+- The band search needs five decisions and lands on band 6; the fine loop then removes the remaining error and lock is declared after four updates inside the dead zone.
+- idac_ctrl and idac_err_dec came from the project runbook; fll_ctrl was written for this project.

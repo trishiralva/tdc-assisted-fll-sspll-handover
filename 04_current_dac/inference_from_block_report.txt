@@ -1,0 +1,6 @@
+4. Current DAC (5-bit plus sign)
+
+- The transfer is a straight line through zero, about +/- 1.9 mA at full scale, and monotonic.
+- Step (source / sink): 61.0 / 60.4 uA typical, 62.2 / 60.8 slow, 61.4 / 60.6 fast (target 60 uA +/- 5 %). DNL and INL below 0.013 LSB without mismatch.
+- Drift over 0.3 to 0.9 V: typical up to 2.2 %, fast up to 1.2 %. Slow reaches 15.2 %: FAILS the 10 % limit above about 0.8 V.
+- With mismatch (100 runs): step 61.3 +/- 3.1 uA, a 5 % sigma that is wide for a 5 % target. Worst DNL 0.31 LSB, always monotonic.

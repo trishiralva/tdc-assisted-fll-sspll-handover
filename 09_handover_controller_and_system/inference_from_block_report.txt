@@ -1,0 +1,9 @@
+9. Full handover controller (handover_fsm and dig_top)
+
+- Handover works in simulation. In the unit test the FSM turns on phase lock within 3 reference cycles (75 ns) of the lock flag, with no case of both loops driving together.
+- Power-up to TRACK takes about 26 us, of which calibration is about 22 us. A -30 or +45 MHz disturbance recovers in 2.1 to 3.4 us.
+- Slow corner FAILS the -150 MHz disturbance (it needs 2.55 GHz; the oscillator tops out near 2.49) and settles with VCTRL at 0.14 to 0.23 V, below the 0.35 to 0.85 V window.
+- dig_top meets timing with +5.68 ns slack and 0 routing violations. This is sky130 (130 nm), not 90 nm, and the GDS has not been DRC or LVS checked.
+- From reading handover_fsm.v: com_qsspd is used without a synchroniser, and the outputs (ssl_en, r1_byp and others) are decoded combinationally from the state, so they can glitch where they cross to the analog side. Neither shows up in these simulations.
+- The system simulations use behavioural analog models. The transistor-level loop uses a behavioural TDC and controller with the band set by hand, and its phase detector is not Team 3's design.
+- Still not done: post-layout extraction, a transistor-level run including calibration and band search, process Monte Carlo, and layout of the top level and of blocks with R or C.

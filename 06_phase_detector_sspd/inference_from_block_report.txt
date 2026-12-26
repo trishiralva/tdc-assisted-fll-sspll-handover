@@ -1,0 +1,5 @@
+6. Sub-sampling phase detector (placeholder)
+
+- With the clock high the sampled nodes follow the 2.4 GHz input; when it falls they hold, and the held difference drives a steady current of about +80 uA.
+- Output current against phase (typical): about +79 uA from 45 to 135 degrees and -78 uA from 225 to 315 degrees. It is not zero at 0 degrees (-14 uA) or 180 degrees (+24 uA).
+- This is NOT the working detector and NOT Team 3's design. The working version used in the closed loop exists only as a netlist (netlists/loop_TT.scs); it has no Virtuoso schematic.

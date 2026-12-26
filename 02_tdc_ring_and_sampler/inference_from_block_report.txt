@@ -1,0 +1,7 @@
+2. TDC front end (7-stage ring and sense-amplifier flip-flop)
+
+- The ring switches cleanly between its two speeds inside the IN window, which is what turns oscillator period into a count of ring states.
+- Code for a 416.67 ps period (target 533): 534.4 typical, 534.0 slow, 534.2 fast. Step 0.780 ps at all three (target 0.782).
+- Flip-flop: 9 of 9 samples correct, at most 76 ps clock-to-output. Mismatch Monte Carlo: 100 % pass, 77.9 +/- 2.3 ps.
+- Slow corner needs +46 % trim on the current step, more than the planned +/- 40 %: widen the trim range.
+- The ring bias currents are ideal sources, so no bias-circuit error is included.
