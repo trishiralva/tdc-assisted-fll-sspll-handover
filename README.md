@@ -15,7 +15,7 @@ simulated in Cadence Incisive, and synthesised and placed-and-routed with **Open
 | Rushil Sachdeva | Nambi Narayana |
 | Adit Somvanshi | Aaryan Bohra |
 | Abhishek Gurlhosur | Aniket Tombare |
-
+| Chirantan Hegde    |
 ## Why two loops?
 
 A sub-sampling PLL gives low phase noise, but it can only pull in a frequency error of about 1 MHz. A ring oscillator drifts much further than
